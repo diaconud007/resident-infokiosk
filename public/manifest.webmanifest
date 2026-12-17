@@ -1,0 +1,14 @@
+{
+  "name": "PM55 InfoKiosk",
+  "short_name": "PM55 InfoKiosk",
+  "description": "Avizierul digital al Asociației de proprietari PM55, Scara C.",
+  "start_url": "/infokiosk/display",
+  "scope": "/infokiosk/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#111827",
+  "theme_color": "#0b1220",
+  "icons": [
+    { "src": "/infokiosk/favicon-display.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

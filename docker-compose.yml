@@ -1,0 +1,11 @@
+services:
+  pm55-infokiosk:
+    image: pm55-infokiosk:${APP_VERSION:-1.3.2}
+    build:
+      context: .
+      args:
+        APP_VERSION: ${APP_VERSION:-1.3.2}
+    container_name: pm55-infokiosk
+    restart: unless-stopped
+    network_mode: host
+    init: true
